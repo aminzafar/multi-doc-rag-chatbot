@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-classic
+langchain-core
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+pypdf
+docx2txt
+fastapi
+uvicorn
+python-multipart
